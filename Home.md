@@ -1,3 +1,3 @@
 Welcome to the Conflict-Resolution-Strategy-Selection wiki!
 
-This figure shows the minimum and maximum number of time ticks are needed to execute a strategy to completion through an examination of the strategy formulation.
+Shows an overview of the proposed strategy to categorize all possible conflict resolution choices based on the social conflict theory
