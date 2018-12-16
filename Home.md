@@ -1,3 +1,3 @@
 Welcome to the Conflict-Resolution-Strategy-Selection wiki!
 
-Shows an overview of the proposed strategy to categorize all possible conflict resolution choices based on the social conflict theory
+present a model of a conflict resolution strategy for a multi-agent system that covers all aspects of conflict processing, from collecting agents’ opinions, recognition of possible conflict status, and through a joint final decision. this approach is to specify a novel structure for classifying conflict states in decision-making in which related factors, such as number of conflicting agents, agent’s confidence level and strength of conflict play essential roles in guiding and selecting the conflict resolution strategies
